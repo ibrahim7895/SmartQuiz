@@ -1,0 +1,10 @@
+flask
+torch
+transformers
+datasets
+sentence-transformers
+scikit-learn
+matplotlib
+accelerate
+pytest
+werkzeug

@@ -1,0 +1,28 @@
+node_modules/
+.npm-cache/
+src/generated/prisma/
+.next/
+out/
+build/
+*.tsbuildinfo
+.env*
+!.env.example
+.DS_Store
+npm-debug.log*
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# AI model weights
+*.safetensors
+
+# Temporary files
+*.log
+.DS_Store
+
+# Large datasets
+*.arrow
+
+# Large MCQ dataset
+ai_services/mcq_featuer/data/final_dataset_mcq.csv

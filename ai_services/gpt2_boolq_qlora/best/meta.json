@@ -1,0 +1,35 @@
+{
+  "best_checkpoint": "./gpt2-boolq-qlora/checkpoints/checkpoint-264",
+  "best_eval_loss": 1.1445538997650146,
+  "global_step": 264,
+  "device": "cuda",
+  "use_4bit": true,
+  "balance_mode": "oversample",
+  "answer_loss_weight": 5.0,
+  "max_prompt_tokens": 512,
+  "max_new_tokens": 40,
+  "threshold": 0.15625,
+  "tune_balanced_acc": 0.5728533434650456,
+  "generation_config": {
+    "no_repeat_ngram_size": 3,
+    "repetition_penalty": 1.05
+  },
+  "num_beams": 4,
+  "eval_metrics": {
+    "method": "Fine-tuned, teacher-forced, calibrated",
+    "accuracy": 0.498,
+    "balanced_acc": 0.5510067803575097,
+    "macro_f1": 0.49580372100871395,
+    "recall_True": 0.34394904458598724,
+    "recall_False": 0.7580645161290323,
+    "pred_True": 153,
+    "pred_False": 347,
+    "TP/FN/FP/TN": "108/206/45/141"
+  },
+  "eval_generation": {
+    "format_%": 100.0,
+    "valid_tf_%": 100.0,
+    "non_degenerate_%": 86.2,
+    "rougeL": 0.36586317867301543
+  }
+}
