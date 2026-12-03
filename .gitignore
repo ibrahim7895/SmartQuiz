@@ -232,9 +232,6 @@ __marimo__/
 # Large datasets
 *.arrow
 
-# Large MCQ dataset
-ai_services/mcq_featuer/data/final_dataset_mcq.csv
+# Large MCQ datasetai_services/mcq_featuer/data/final_dataset_mcq.csv
 
-# Large datasets
-*.arrow
-ai_services/mcq_featuer/data/final_dataset_mcq.csv
+
