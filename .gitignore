@@ -228,3 +228,9 @@ __marimo__/
 
 # AI model files
 *.safetensors
+
+# Large datasets
+*.arrow
+
+# Large MCQ dataset
+ai_services/mcq_featuer/data/final_dataset_mcq.csv
